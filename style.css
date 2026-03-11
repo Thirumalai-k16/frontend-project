@@ -1,0 +1,154 @@
+/* BODY BACKGROUND */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("https://images.pexels.com/photos/13185296/pexels-photo-13185296.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* MAIN CONTAINER */
+.main-container {
+    background-image: url("cafeteria-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+/* POPUP */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+.popup-box button {
+    margin-top: 15px;
+    padding: 8px 20px;
+    background: #8b0033;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* HEADER */
+.header {
+    background: #856139;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 15px;
+}
+
+.menu a {
+    margin: 0 8px;
+    cursor: pointer;
+}
+
+.header input {
+    margin-left: auto;
+    padding: 6px;
+}
+
+/* LAYOUT */
+.layout {
+    display: grid;
+    grid-template-columns: 200px 1fr 250px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background:black;
+    color:white;
+    padding: 15px;
+    width: 170px;  
+    height: 100vh; 
+    background-image: url("https://images.pexels.com/photos/18912369/pexels-photo-18912369.jpeg");
+    background-position: center;
+    background-size: cover;
+}
+aside{
+    width: 300px;  
+    height: 100vh; 
+    background-image: url("https://images.pexels.com/photos/18912369/pexels-photo-18912369.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.sidebar li {
+    list-style: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+/* PRODUCTS */
+.products {
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.product {
+    width: 200px;
+    background: burlywood;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.product img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product button {
+    background: #777;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* CART */
+.cart {
+    background: burlywood;
+    background:black;
+    color:white;
+    padding: 15px;
+    width: 5cm;  
+    height: 12cm; 
+    background-image: url("https://images.pexels.com/photos/18912369/pexels-photo-18912369.jpeg");
+    background-position: center;
+    background-size: cover;
+}
+
+/* SUPPORT */
+.support {
+    background: #856139;;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
